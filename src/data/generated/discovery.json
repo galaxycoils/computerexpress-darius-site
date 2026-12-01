@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "collectedAt": "2026-11-28T07:54:13.162Z",
+  "collectedAt": "2026-12-01T02:13:53.703Z",
   "publicationState": "autonomous",
   "notice": "Autonomous official-source discovery. Items are links to primary municipal/police pages only; no invented reporting.",
   "sources": [
@@ -10,7 +10,7 @@
       "itemCount": 9,
       "datedItems": 9,
       "metadataFailures": 0,
-      "checkedAt": "2026-11-28T07:54:13.162Z"
+      "checkedAt": "2026-12-01T02:13:53.703Z"
     },
     {
       "id": "st-catharines-public-notices",
@@ -18,7 +18,7 @@
       "itemCount": 10,
       "datedItems": 10,
       "metadataFailures": 0,
-      "checkedAt": "2026-11-28T07:54:13.162Z"
+      "checkedAt": "2026-12-01T02:13:53.703Z"
     },
     {
       "id": "welland-news",
@@ -26,7 +26,7 @@
       "itemCount": 8,
       "datedItems": 8,
       "metadataFailures": 0,
-      "checkedAt": "2026-11-28T07:54:13.162Z"
+      "checkedAt": "2026-12-01T02:13:53.703Z"
     },
     {
       "id": "thorold-news",
@@ -34,15 +34,15 @@
       "itemCount": 10,
       "datedItems": 10,
       "metadataFailures": 0,
-      "checkedAt": "2026-11-28T07:54:13.162Z"
+      "checkedAt": "2026-12-01T02:13:53.703Z"
     },
     {
       "id": "niagara-region-news",
       "ok": true,
-      "itemCount": 15,
-      "datedItems": 15,
+      "itemCount": 16,
+      "datedItems": 16,
       "metadataFailures": 0,
-      "checkedAt": "2026-11-28T07:54:13.162Z"
+      "checkedAt": "2026-12-01T02:13:53.703Z"
     },
     {
       "id": "nrps-media-releases",
@@ -50,7 +50,7 @@
       "itemCount": 10,
       "datedItems": 10,
       "metadataFailures": 0,
-      "checkedAt": "2026-11-28T07:54:13.162Z"
+      "checkedAt": "2026-12-01T02:13:53.703Z"
     }
   ],
   "items": [
@@ -64,7 +64,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-09-28",
       "firstObservedAt": "2026-10-20T21:25:19.381Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -106,7 +106,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-11-10",
       "firstObservedAt": "2026-11-11T06:29:37.803Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -120,7 +120,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-09-14",
       "firstObservedAt": "2026-10-20T21:25:19.381Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -190,7 +190,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-11-13",
       "firstObservedAt": "2026-11-13T19:45:47.630Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -204,7 +204,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-10-01",
       "firstObservedAt": "2026-10-20T21:25:19.381Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -218,7 +218,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-11-27",
       "firstObservedAt": "2026-11-26T21:37:22.843Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -232,7 +232,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-11-24",
       "firstObservedAt": "2026-11-24T22:29:41.391Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -246,7 +246,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-11-12",
       "firstObservedAt": "2026-11-12T19:57:42.505Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -260,7 +260,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-10-21",
       "firstObservedAt": "2026-10-21T17:13:49.565Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -302,7 +302,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-11-19",
       "firstObservedAt": "2026-11-23T23:56:53.081Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -330,7 +330,21 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-10-05",
       "firstObservedAt": "2026-10-20T21:25:19.381Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
+      "status": "published",
+      "reviewRequired": false
+    },
+    {
+      "id": "57bfe4ad8e984551",
+      "title": "Region starts reconstruction of McLeod Road in Niagara Falls",
+      "url": "https://www.niagararegion.ca/news-and-notices/posts/region-starts-reconstruction-of-mcleod-road-in-niagara-falls/",
+      "sourceId": "niagara-region-news",
+      "sourceName": "Niagara Region News and Notices",
+      "city": "Niagara Region",
+      "kind": "official-notice",
+      "sourcePublishedAt": "2026-11-30",
+      "firstObservedAt": "2026-12-01T02:13:53.703Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -372,7 +386,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-11-09",
       "firstObservedAt": "2026-11-09T22:24:45.263Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -498,7 +512,21 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-11-18",
       "firstObservedAt": "2026-11-18T20:35:58.088Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
+      "status": "published",
+      "reviewRequired": false
+    },
+    {
+      "id": "4084f47bf9aaaf69",
+      "title": "Road closure for Regional Roads 512, 81 and 40 in Grimsby",
+      "url": "https://www.niagararegion.ca/news-and-notices/posts/road-closure-for-regional-roads-512-81-and-40-in-grimsby/",
+      "sourceId": "niagara-region-news",
+      "sourceName": "Niagara Region News and Notices",
+      "city": "Niagara Region",
+      "kind": "official-notice",
+      "sourcePublishedAt": "2026-11-30",
+      "firstObservedAt": "2026-12-01T02:13:53.703Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -568,7 +596,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-10-26",
       "firstObservedAt": "2026-10-26T20:29:53.361Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -778,7 +806,7 @@
       "kind": "public-safety",
       "sourcePublishedAt": "2026-11-28",
       "firstObservedAt": "2026-11-28T07:54:13.162Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -820,7 +848,7 @@
       "kind": "public-safety",
       "sourcePublishedAt": "2026-11-24",
       "firstObservedAt": "2026-11-23T23:56:53.081Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -890,7 +918,7 @@
       "kind": "public-safety",
       "sourcePublishedAt": "2026-11-27",
       "firstObservedAt": "2026-11-27T21:21:05.779Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -904,7 +932,7 @@
       "kind": "public-safety",
       "sourcePublishedAt": "2026-11-22",
       "firstObservedAt": "2026-11-22T06:54:01.990Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -1100,7 +1128,7 @@
       "kind": "public-safety",
       "sourcePublishedAt": "2026-11-27",
       "firstObservedAt": "2026-11-27T21:21:05.779Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -1338,7 +1366,7 @@
       "kind": "public-safety",
       "sourcePublishedAt": "2026-11-23",
       "firstObservedAt": "2026-11-23T23:56:53.081Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -1450,7 +1478,7 @@
       "kind": "public-safety",
       "sourcePublishedAt": "2026-11-24",
       "firstObservedAt": "2026-11-23T23:56:53.081Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -1520,7 +1548,7 @@
       "kind": "public-safety",
       "sourcePublishedAt": "2026-11-23",
       "firstObservedAt": "2026-11-23T23:56:53.081Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -1800,7 +1828,7 @@
       "kind": "public-safety",
       "sourcePublishedAt": "2026-11-24",
       "firstObservedAt": "2026-11-24T22:29:41.391Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -1856,7 +1884,7 @@
       "kind": "public-safety",
       "sourcePublishedAt": "2026-11-24",
       "firstObservedAt": "2026-11-23T23:56:53.081Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -2038,7 +2066,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-11-28",
       "firstObservedAt": "2026-11-27T21:21:05.779Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -2066,7 +2094,21 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-11-24",
       "firstObservedAt": "2026-11-24T22:29:41.391Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
+      "status": "published",
+      "reviewRequired": false
+    },
+    {
+      "id": "6cb913a9b311c992",
+      "title": "Free holiday parking with HONK is back",
+      "url": "https://www.stcatharines.ca/news/posts/free-holiday-parking-with-honk-is-back/",
+      "sourceId": "st-catharines-news",
+      "sourceName": "City of St. Catharines News",
+      "city": "St. Catharines",
+      "kind": "official-notice",
+      "sourcePublishedAt": "2026-11-30",
+      "firstObservedAt": "2026-12-01T02:13:53.703Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -2094,7 +2136,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-11-25",
       "firstObservedAt": "2026-11-24T22:29:41.391Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -2836,7 +2878,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-11-12",
       "firstObservedAt": "2026-11-12T19:57:42.505Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -2850,7 +2892,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-11-10",
       "firstObservedAt": "2026-11-10T19:46:19.156Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -2865,6 +2907,20 @@
       "sourcePublishedAt": "2026-09-30",
       "firstObservedAt": "2026-09-30T05:33:54.630Z",
       "lastObservedAt": "2026-11-17T20:58:26.710Z",
+      "status": "published",
+      "reviewRequired": false
+    },
+    {
+      "id": "45f02e444ddb2a88",
+      "title": "Notice of Hearing Property Standards Appeal: 249 Niagara Street",
+      "url": "https://www.stcatharines.ca/news/posts/notice-of-hearing-property-standards-appeal-249-niagara-street/",
+      "sourceId": "st-catharines-public-notices",
+      "sourceName": "City of St. Catharines Public Notices",
+      "city": "St. Catharines",
+      "kind": "official-notice",
+      "sourcePublishedAt": "2026-11-30",
+      "firstObservedAt": "2026-12-01T02:13:53.703Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -2906,7 +2962,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-10-19",
       "firstObservedAt": "2026-10-20T19:18:01.951Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -2920,7 +2976,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-10-19",
       "firstObservedAt": "2026-10-20T19:18:01.951Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -2962,7 +3018,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-10-19",
       "firstObservedAt": "2026-10-20T19:18:01.951Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -2976,7 +3032,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-10-19",
       "firstObservedAt": "2026-10-20T19:18:01.951Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -3074,7 +3130,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-11-02",
       "firstObservedAt": "2026-11-03T01:00:39.648Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -3172,7 +3228,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-11-18",
       "firstObservedAt": "2026-11-18T20:35:58.088Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -3186,7 +3242,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-11-18",
       "firstObservedAt": "2026-11-18T20:35:58.088Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -3242,7 +3298,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-10-27",
       "firstObservedAt": "2026-10-27T22:15:11.498Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -3256,7 +3312,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-11-21",
       "firstObservedAt": "2026-11-20T20:25:38.239Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -3457,6 +3513,20 @@
       "reviewRequired": false
     },
     {
+      "id": "180f93a1a51d8349",
+      "title": "Temporary Road Closure : Alexandra Dr. : Nov. 30 to Dec. 4",
+      "url": "https://www.thorold.ca/news/news/temporary-road-closure-alexandra-dr-nov-30-to-dec-4/",
+      "sourceId": "thorold-news",
+      "sourceName": "City of Thorold News",
+      "city": "Thorold",
+      "kind": "official-notice",
+      "sourcePublishedAt": "2026-11-30",
+      "firstObservedAt": "2026-12-01T02:13:53.703Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
+      "status": "published",
+      "reviewRequired": false
+    },
+    {
       "id": "d4f6a332c557ceb8",
       "title": "Temporary Road Closure : Alexandria Drive : September 22",
       "url": "https://www.thorold.ca/news/news/temporary-road-closure-alexandria-drive-september-22/",
@@ -3564,7 +3634,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-10-23",
       "firstObservedAt": "2026-10-23T17:08:28.616Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -3592,7 +3662,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-10-21",
       "firstObservedAt": "2026-10-21T14:25:26.727Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -3634,7 +3704,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-10-15",
       "firstObservedAt": "2026-10-15T21:23:56.270Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -3662,7 +3732,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-11-20",
       "firstObservedAt": "2026-11-20T20:25:38.239Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -3676,7 +3746,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-10-26",
       "firstObservedAt": "2026-10-26T20:29:53.361Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -3690,7 +3760,21 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-11-05",
       "firstObservedAt": "2026-11-04T19:48:16.307Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
+      "status": "published",
+      "reviewRequired": false
+    },
+    {
+      "id": "2297d5310546d39a",
+      "title": "Water Shut-Off : Downtown Thorold : Nov 30 to Dec 2",
+      "url": "https://www.thorold.ca/news/news/water-shut-off-downtown-thorold-nov-30-to-dec-2/",
+      "sourceId": "thorold-news",
+      "sourceName": "City of Thorold News",
+      "city": "Thorold",
+      "kind": "official-notice",
+      "sourcePublishedAt": "2026-11-30",
+      "firstObservedAt": "2026-12-01T02:13:53.703Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -3732,7 +3816,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-10-26",
       "firstObservedAt": "2026-10-26T20:29:53.361Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -3760,7 +3844,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-11-10",
       "firstObservedAt": "2026-11-11T06:29:37.803Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -3830,7 +3914,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-11-11",
       "firstObservedAt": "2026-11-10T19:46:19.156Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -3886,7 +3970,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-11-26",
       "firstObservedAt": "2026-11-26T21:37:22.843Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -3928,7 +4012,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-11-19",
       "firstObservedAt": "2026-11-16T22:08:21.379Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -3970,7 +4054,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-10-27",
       "firstObservedAt": "2026-10-27T22:15:11.498Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -3999,6 +4083,20 @@
       "sourcePublishedAt": "2026-10-05",
       "firstObservedAt": "2026-10-08T13:49:20.934Z",
       "lastObservedAt": "2026-11-17T20:58:26.710Z",
+      "status": "published",
+      "reviewRequired": false
+    },
+    {
+      "id": "ca32ba4a587346dc",
+      "title": "Welland calls for continued provincial investment in critical infrastructure",
+      "url": "https://www.welland.ca/news/posts/welland-calls-for-continued-provincial-investment-in-critical-infrastructure/",
+      "sourceId": "welland-news",
+      "sourceName": "City of Welland News",
+      "city": "Welland",
+      "kind": "official-notice",
+      "sourcePublishedAt": "2026-11-30",
+      "firstObservedAt": "2026-12-01T02:13:53.703Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     },
@@ -4054,7 +4152,7 @@
       "kind": "official-notice",
       "sourcePublishedAt": "2026-11-16",
       "firstObservedAt": "2026-11-16T22:08:21.379Z",
-      "lastObservedAt": "2026-11-28T07:54:13.162Z",
+      "lastObservedAt": "2026-12-01T02:13:53.703Z",
       "status": "published",
       "reviewRequired": false
     }
