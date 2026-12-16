@@ -6,13 +6,114 @@
  * - thorold.ca
  * - niagararegion.ca
  *
- * Updated: 2026-10-21
- * Note: Added Committee of Adjustment hearings for 74 and 78 Oliver Lane (A-56/26 and A-57/26, Nov 12, 2026). Road closures for Oct. 20 page returned 404.
+ * Updated: 2026-12-16
+ * Note: Added heritage designation intentions for 164 King St and 37-39 Ontario St (Dec 2); CoA hearings for 1620 Welland Canal Pkwy (A-61/26) and 142 Queenston St (A-60/26) on Dec 8 (now complete); property standards appeal 249 Niagara St; Welland 164 Thorold Rd open house (Dec 8 complete); Thorold 7-9 Ormond St N ZBA public meeting Jan 19 2027.
  * Next review: Daily
  */
 import { getRenderNow, parseTorontoDate } from "../utils/renderClock.js";
 
 export const planningNotices = [
+  {
+    id: "stc-164-king-st-heritage-designate",
+    municipality: "St. Catharines",
+    type: "Heritage Designation Intention (Ontario Heritage Act)",
+    title: "164 King Street — Notice of Intention to Designate",
+    description: "City Council intends to designate the property at 164 King Street under Part IV of the Ontario Heritage Act as a property of cultural heritage value or interest. The red-brick Italianate-style residence constructed around 1862 is associated with Sylvester Neelon. Any objection must be filed in writing within 30 days of the December 2, 2026 notice.",
+    status: "Open for Objection",
+    publishedDate: "2026-12-02",
+    sourceUrl: "https://www.stcatharines.ca/news/posts/public-notice-ontario-heritage-act-notice-of-intention-to-designate-164-king-street/",
+    category: "heritage",
+    tags: ["Heritage", "King Street", "Designation", "St. Catharines", "Ontario Heritage Act"],
+  },
+  {
+    id: "stc-37-39-ontario-st-heritage-designate",
+    municipality: "St. Catharines",
+    type: "Heritage Designation Intention (Ontario Heritage Act)",
+    title: "37-39 Ontario Street — Notice of Intention to Designate (Masonic Temple)",
+    description: "City Council intends to designate the historic Masonic Temple at 37-39 Ontario Street under Part IV of the Ontario Heritage Act. The property features a rare surviving cast-iron commercial façade from the 1870s. Objections must be filed within 30 days of the December 2, 2026 notice.",
+    status: "Open for Objection",
+    publishedDate: "2026-12-02",
+    sourceUrl: "https://www.stcatharines.ca/news/posts/public-notice-ontario-heritage-act-notice-of-intention-to-designate-37-39-ontario-street/",
+    category: "heritage",
+    tags: ["Heritage", "Ontario Street", "Designation", "Masonic Temple", "St. Catharines", "Ontario Heritage Act"],
+  },
+  {
+    id: "stc-249-niagara-st-property-standards",
+    municipality: "St. Catharines",
+    type: "Property Standards Appeal Hearing",
+    title: "249 Niagara Street — Property Standards Appeal Hearing",
+    description: "The Property Standards Committee held an electronic meeting on December 9, 2026 at 5 p.m. to hear an appeal from an Order of the Property Standards Officer dated October 6, 2026 regarding the property at 249 Niagara Street.",
+    status: "Meeting Complete",
+    meetingDate: "2026-12-09T17:00:00",
+    publishedDate: "2026-11-30",
+    sourceUrl: "https://www.stcatharines.ca/news/posts/notice-of-hearing-property-standards-appeal-249-niagara-street/",
+    category: "property-standards",
+    tags: ["Property Standards", "Appeal", "Niagara Street", "St. Catharines"],
+  },
+  {
+    id: "stc-1620-welland-canal-pkwy-a-61-26",
+    municipality: "St. Catharines",
+    type: "Minor Variance (Committee of Adjustment)",
+    title: "1620 Welland Canal Parkway — Variances for Townhouses and Apartment Building",
+    description: "Application A-61/26 from Miele Family Holdings Inc sought minor variances to facilitate a private road development of five condominium townhouse units and a four-storey 8-unit apartment building. The Committee of Adjustment hearing was held December 8, 2026 at 5:00 p.m.",
+    fileNumber: "A-61/26",
+    status: "Meeting Complete",
+    meetingDate: "2026-12-08T17:00:00",
+    meetingLocation: "Council Chambers, 50 Church St",
+    submissionDeadline: "2026-12-04T12:00:00",
+    submissionEmail: "cofa@stcatharines.ca",
+    publishedDate: "2026-11-18",
+    sourceUrl: "https://www.stcatharines.ca/news/posts/public-notice-1620-welland-canal-parkway/",
+    category: "minor-variance",
+    tags: ["Minor Variance", "Welland Canal Parkway", "Committee of Adjustment", "St. Catharines", "Townhouse", "Apartment"],
+  },
+  {
+    id: "stc-142-queenston-st-a-60-26",
+    municipality: "St. Catharines",
+    type: "Minor Variance (Committee of Adjustment)",
+    title: "142 Queenston Street — Variances for Mixed-Use Development with 831 Units",
+    description: "Application A-60/26 from 1001038236 Ontario Inc sought minor variances to facilitate construction of a mixed-use development with 831 residential units and 452 square metres of ground-floor commercial space. The Committee of Adjustment hearing was held December 8, 2026 at 5:00 p.m.",
+    fileNumber: "A-60/26",
+    status: "Meeting Complete",
+    meetingDate: "2026-12-08T17:00:00",
+    meetingLocation: "Council Chambers, 50 Church St",
+    submissionDeadline: "2026-12-04T12:00:00",
+    submissionEmail: "cofa@stcatharines.ca",
+    publishedDate: "2026-11-18",
+    sourceUrl: "https://www.stcatharines.ca/news/posts/public-hearing-142-queenston-street/",
+    category: "minor-variance",
+    tags: ["Minor Variance", "Queenston Street", "Mixed-Use", "Committee of Adjustment", "St. Catharines"],
+  },
+  {
+    id: "welland-164-thorold-rd-public-info",
+    municipality: "Welland",
+    type: "Official Plan Amendment / Zoning By-law Amendment (Public Information)",
+    title: "164 Thorold Road — Public Open House for 8-Storey 76-Unit Residential Building",
+    description: "Applications PLZBLA202600176 and PLOPA202600177 to rezone and redesignate 164 Thorold Road to permit an eight-storey residential building with 76 dwelling units. An in-person public open house was held December 8, 2026 at 6:00 p.m. at Civic Square Community Room. A statutory public hearing will be held at a future date.",
+    fileNumber: "PLZBLA202600176 / PLOPA202600177",
+    status: "Meeting Complete",
+    meetingDate: "2026-12-08T18:00:00",
+    meetingLocation: "Civic Square Community Room, 60 East Main Street, Welland",
+    publishedDate: "2026-11-19",
+    sourceUrl: "https://www.welland.ca/news/posts/notice-of-public-information-process-concerning-proposed-planning-applications-164-thorold-road/",
+    category: "official-plan-amendment",
+    tags: ["Official Plan", "Zoning", "Thorold Road", "Public Information", "Welland", "Residential", "Apartment"],
+  },
+  {
+    id: "thorold-7-9-ormond-st-n-zba",
+    municipality: "Thorold",
+    type: "Zoning By-law Amendment (Public Meeting)",
+    title: "7-9 Ormond Street North — Notice of Public Meeting for Zoning By-law Amendment",
+    description: "Notice of Public Meeting for a proposed Zoning By-law Amendment (File D14-11-2026) for 7-9 Ormond Street North. Meeting scheduled for Tuesday, January 19, 2027 at 6:30 p.m. in hybrid format at City Hall Council Chamber or virtually.",
+    fileNumber: "D14-11-2026",
+    status: "Hearing Scheduled",
+    meetingDate: "2027-01-19T18:30:00",
+    meetingLocation: "City Hall Council Chamber, Thorold (hybrid / YouTube)",
+    publishedDate: "2026-12-15",
+    sourceUrl: "https://www.thorold.ca/news/news/notice-of-public-meeting-for-a-zoning-by-law-amendment-7-9-ormond-st-n/",
+    category: "zoning-by-law-amendment",
+    tags: ["Zoning", "Ormond Street", "Public Meeting", "Thorold"],
+  },
   {
     id: "stc-78-oliver-lane-a-57-26",
     municipality: "St. Catharines",
@@ -993,4 +1094,5 @@ export function getNoticeStats(now = getRenderNow(), notices = planningNotices) 
     upcomingMeetings: getFutureMeetings(now, notices).length,
   };
 }
+
 

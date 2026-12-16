@@ -2,13 +2,70 @@
  * NRPS Police Media Releases for St. Catharines Digital
  * Sourced exclusively from https://www.niagarapolice.ca/news/posts/
  * Official Niagara Regional Police Service media releases & community notifications.
- * Updated: 2026-10-22
+ * Updated: 2026-12-16
  * Next review: Daily (cron) — refresh from niagarapolice.ca
- * Note: Added the Oct 21 Thorold weapons release (five youths, incident 26-132903) and two Oct 22 Niagara Falls releases (drug trafficking seizure, incident 26-132779; ICE Unit arrest, incident 26-110157). The Oct 20 located-person update remains in the archive.
+ * Note: Added Dec 13 St. Catharines armed robbery (26-155551), Dec 11 Niagara Falls drug seizure over $75k (26-154753), and Dec 11 missing person Kimberly Hatcher of Thorold (26-154249).
  */
 import { getRenderNow } from '../utils/renderClock.js'
 
 export const nrpsReleases = [
+  {
+    id: 'nrps-2026-12-13-st-catharines-armed-robbery',
+    date: '2026-12-13',
+    headline: 'St. Catharines Armed Robbery – Suspects to Identify',
+    municipality: 'St. Catharines',
+    type: 'Media Release (Robbery Investigation / Public Assistance)',
+    url: 'https://www.niagarapolice.ca/news/posts/st-catharines-armed-robbery-suspects-to-identify/',
+    source: 'Niagara Regional Police Service',
+    tags: ['Robbery', 'Armed', 'Public Assistance', 'St. Catharines', '1 District', 'Criminal Investigations Bureau'],
+    category: 'robbery',
+    incident_date: '2026-12-13T06:30:00-05:00',
+    published: '2026-12-13T00:00:00-05:00',
+    location: { text: 'Residence on Carriage Road, St. Catharines', lat: null, lng: null },
+    contact: { unit: '1 District CIB', phone: '(905) 688-4111', ext: '1009703', anonymous: '289-248-1058' },
+    incident_number: '26-155551'
+  },
+  {
+    id: 'nrps-2026-12-11-niagara-falls-drug-seizure-75k',
+    date: '2026-12-11',
+    headline: 'Over $75,000 in Drugs and Currency Seized in Trafficking Investigation – Niagara Falls',
+    municipality: 'Niagara Falls',
+    type: 'Media Release (Drug Trafficking Investigation)',
+    url: 'https://www.niagarapolice.ca/news/posts/over-75-000-in-drugs-and-currency-seized-in-trafficking-investigation-niagara-falls/',
+    source: 'Niagara Regional Police Service',
+    tags: ['Drug Trafficking', 'Arrest', 'Niagara Falls', '2 District', 'Street Crime Unit', 'Opioid Enforcement', 'Fentanyl', 'Cocaine'],
+    category: 'drug-investigation',
+    published: '2026-12-11T00:00:00-05:00',
+    location: { text: 'Residence on Robinson Street, Niagara Falls', lat: null, lng: null },
+    charges: [
+      { name: 'Possession of a Schedule I Substance for the Purpose of Trafficking (Fentanyl)', accused: 'Barry HUNT', age: 38, city: 'Niagara Falls', status: 'in custody / bail hearing' },
+      { name: 'Possession of a Schedule I Substance for the Purpose of Trafficking (Cocaine)', accused: 'Barry HUNT', age: 38, city: 'Niagara Falls', status: 'in custody / bail hearing' },
+      { name: 'Possession of a Schedule I Substance for the Purpose of Trafficking (Fentanyl)', accused: 'Maddison KELLER', age: 37, city: 'Niagara Falls', status: 'in custody / bail hearing' },
+      { name: 'Possession of a Schedule I Substance for the Purpose of Trafficking (Cocaine)', accused: 'Maddison KELLER', age: 37, city: 'Niagara Falls', status: 'in custody / bail hearing' },
+      { name: 'Possession of a Schedule I Substance for the Purpose of Trafficking (Fentanyl)', accused: 'Tori CALDER', age: 34, city: 'No Fixed Abode', status: 'in custody / bail hearing' },
+      { name: 'Possession of a Schedule I Substance for the Purpose of Trafficking (Cocaine)', accused: 'Tori CALDER', age: 34, city: 'No Fixed Abode', status: 'in custody / bail hearing' }
+    ],
+    court: [
+      { label: 'Bail hearing', date: '2026-12-11', venue: 'Robert S.K. Welch Courthouse', address: '59 Church Street, St. Catharines' }
+    ],
+    contact: { unit: '2 District Street Crime Unit', phone: '(905) 688-4111', ext: '1009667', anonymous: '289-248-1058' },
+    incident_number: '26-154753'
+  },
+  {
+    id: 'nrps-2026-12-11-missing-kimberly-hatcher-thorold',
+    date: '2026-12-11',
+    headline: 'MISSING PERSON: 43-year-old Kimberly HATCHER of Thorold',
+    municipality: 'Thorold',
+    type: 'Media Release (Missing Person / Public Assistance)',
+    url: 'https://www.niagarapolice.ca/news/posts/missing-person-43-year-old-kimberly-hatcher-of-thorold/',
+    source: 'Niagara Regional Police Service',
+    tags: ['Missing Person', 'Public Assistance', 'Thorold', '1 District'],
+    category: 'missing-person',
+    published: '2026-12-11T00:00:00-05:00',
+    location: { text: 'Last seen on Explorer Way in Thorold', lat: null, lng: null },
+    contact: { unit: 'Niagara Regional Police Service', phone: '(905) 688-4111', anonymous: 'Crime Stoppers' },
+    incident_number: '26-154249'
+  },
   {
     id: 'nrps-2026-10-22-niagara-falls-drug-trafficking-seizure-200k',
     date: '2026-10-22',
@@ -1068,5 +1125,6 @@ export function getNrpsStats(now = getRenderNow()) {
     latestDate,
   };
 }
+
 
 
