@@ -2,13 +2,49 @@
  * NRPS Police Media Releases for St. Catharines Digital
  * Sourced exclusively from https://www.niagarapolice.ca/news/posts/
  * Official Niagara Regional Police Service media releases & community notifications.
- * Updated: 2026-10-22
+ * Updated: 2026-12-19
  * Next review: Daily (cron) — refresh from niagarapolice.ca
- * Note: Added the Oct 21 Thorold weapons release (five youths, incident 26-132903) and two Oct 22 Niagara Falls releases (drug trafficking seizure, incident 26-132779; ICE Unit arrest, incident 26-110157). The Oct 20 located-person update remains in the archive.
+ * Note: Added Dec 11 Niagara Falls drug seizure (incident 26-154753), Dec 15 St. Catharines homicide SIU update (incident 26-98996), and other recent media releases.
  */
 import { getRenderNow } from '../utils/renderClock.js'
 
 export const nrpsReleases = [
+  {
+    id: 'nrps-2026-12-15-st-catharines-homicide-siu-update',
+    date: '2026-12-15',
+    headline: 'UPDATE 1 – St Catharines Male Arrested in Homicide – SIU Investigating',
+    municipality: 'St. Catharines',
+    type: 'Media Release (Homicide Update / SIU)',
+    url: 'https://www.niagarapolice.ca/news/posts/update-1-st-catharines-male-arrested-in-homicide-siu-investigating/',
+    source: 'Niagara Regional Police Service',
+    tags: ['Homicide', 'SIU', 'Update', 'St. Catharines', '1 District'],
+    category: 'homicide',
+    published: '2026-12-15T00:00:00-05:00',
+    incident_number: '26-98996'
+  },
+  {
+    id: 'nrps-2026-12-11-niagara-falls-drug-seizure-75k',
+    date: '2026-12-11',
+    headline: 'Over $75,000 in Drugs and Currency Seized in Trafficking Investigation – Niagara Falls',
+    municipality: 'Niagara Falls',
+    type: 'Media Release (Drug Trafficking Investigation)',
+    url: 'https://www.niagarapolice.ca/news/posts/over-75-000-in-drugs-and-currency-seized-in-trafficking-investigation-niagara-falls/',
+    source: 'Niagara Regional Police Service',
+    tags: ['Drug Trafficking', 'Arrest', 'Niagara Falls', '2 District', 'Fentanyl', 'Cocaine'],
+    category: 'drug-investigation',
+    published: '2026-12-11T00:00:00-05:00',
+    location: { text: 'Residence on Robinson Street, Niagara Falls', lat: null, lng: null },
+    charges: [
+      { name: 'Possession of Schedule I Substance for Trafficking (Fentanyl)', accused: 'Barry HUNT', age: 38, city: 'Niagara Falls', status: 'in custody' },
+      { name: 'Possession of Schedule I Substance for Trafficking (Cocaine)', accused: 'Barry HUNT', age: 38, city: 'Niagara Falls', status: 'in custody' },
+      { name: 'Possession of Schedule I Substance for Trafficking (Fentanyl)', accused: 'Maddison KELLER', age: 37, city: 'Niagara Falls', status: 'in custody' },
+      { name: 'Possession of Schedule I Substance for Trafficking (Cocaine)', accused: 'Maddison KELLER', age: 37, city: 'Niagara Falls', status: 'in custody' },
+      { name: 'Possession of Schedule I Substance for Trafficking (Fentanyl)', accused: 'Tori CALDER', age: 34, city: 'No Fixed Abode', status: 'in custody' },
+      { name: 'Possession of Schedule I Substance for Trafficking (Cocaine)', accused: 'Tori CALDER', age: 34, city: 'No Fixed Abode', status: 'in custody' }
+    ],
+    contact: { unit: '2 District', phone: '905-688-4111', ext: '1009667', anonymous: '289-248-1058' },
+    incident_number: '26-154753'
+  },
   {
     id: 'nrps-2026-10-22-niagara-falls-drug-trafficking-seizure-200k',
     date: '2026-10-22',
@@ -1068,5 +1104,6 @@ export function getNrpsStats(now = getRenderNow()) {
     latestDate,
   };
 }
+
 
 
