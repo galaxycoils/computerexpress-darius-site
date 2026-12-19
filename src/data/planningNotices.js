@@ -74,4 +74,22 @@ export const planningNotices = [
     category: "road-closure",
     tags: ["Road Closure", "Hanson Drive", "Rockwood Avenue", "St. Catharines", "Traffic Notice"],
   },
-PLACEHOLDER_REST
+  {
+    id: "stc-78-oliver-lane-a-57-26",
+    municipality: "St. Catharines",
+    type: "Minor Variance (Committee of Adjustment)",
+    title: "78 Oliver Lane — Exterior Side Yard and Platform Setback Variances for Semi-Detached with ADUs",
+    description:
+      "Application A-57/26 from 17912170 Canada Corp seeks minor variances to facilitate construction of a semi-detached dwelling with two additional dwelling units, including reductions to exterior side yard setbacks for the dwelling and garage, platform setbacks, and permission for an exterior staircase in the front yard.",
+    fileNumber: "A-57/26",
+    status: "Hearing Scheduled",
+    meetingDate: "2026-11-12T17:00:00",
+    meetingLocation: "Council Chambers, 50 Church St",
+    submissionDeadline: "2026-11-06T12:00:00",
+    submissionEmail: "cofa@stcatharines.ca",
+    publishedDate: "2026-10-19",
+    sourceUrl: "https://www.stcatharines.ca/news/posts/notice-of-hearing-78-oliver-lane/",
+    category: "minor-variance",
+    tags: ["Minor Variance", "Oliver Lane", "Committee of Adjustment", "St. Catharines", "Semi-Detached", "ADU", "Setback"],
+  },
+PLACEHOLDER_CUT
