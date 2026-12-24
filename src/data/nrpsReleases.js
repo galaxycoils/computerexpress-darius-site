@@ -2,13 +2,64 @@
  * NRPS Police Media Releases for St. Catharines Digital
  * Sourced exclusively from https://www.niagarapolice.ca/news/posts/
  * Official Niagara Regional Police Service media releases & community notifications.
- * Updated: 2026-10-22
+ * Updated: 2026-12-24
  * Next review: Daily (cron) — refresh from niagarapolice.ca
- * Note: Added the Oct 21 Thorold weapons release (five youths, incident 26-132903) and two Oct 22 Niagara Falls releases (drug trafficking seizure, incident 26-132779; ICE Unit arrest, incident 26-110157). The Oct 20 located-person update remains in the archive.
+ * Note: Added Dec 23 fatal impaired driving collision in St. Catharines (incident 26-159119), Dec 22 St. Catharines man wanted in stolen property investigation (incident 26-158021), and Dec 21 update that 14-year-old missing person from Fort Erie was located safely (incident 26-158554).
  */
 import { getRenderNow } from '../utils/renderClock.js'
 
 export const nrpsReleases = [
+
+  {
+    id: 'nrps-2026-12-23-st-catharines-fatal-impaired-motorcycle',
+    date: '2026-12-23',
+    headline: '29-year-old Welland Man Charged in Fatal Impaired Driving Investigation',
+    municipality: 'St. Catharines',
+    type: 'Media Release (Impaired Driving / Fatal Collision)',
+    url: 'https://www.niagarapolice.ca/news/posts/29-year-old-welland-man-charged-in-fatal-impaired-driving-investigation/',
+    source: 'Niagara Regional Police Service',
+    tags: ['Impaired Driving', 'Fatal Collision', 'Motorcycle', 'Arrest', 'St. Catharines', '1 District'],
+    category: 'collision',
+    incident_date: '2026-12-22T13:40:00-05:00',
+    published: '2026-12-23T00:00:00-05:00',
+    location: { text: 'Pelham Road near Seventh Street Louth, St. Catharines', lat: null, lng: null },
+    charges: [
+      { name: 'Impaired Operation of a Conveyance Causing Death', accused: 'Nickalus RODRIQUES', age: 29, city: 'Welland', status: 'in custody pending bail hearing' },
+      { name: 'Owner Operate Motor Vehicle on a Highway – No Insurance', accused: 'Nickalus RODRIQUES', age: 29, city: 'Welland', status: 'in custody pending bail hearing' }
+    ],
+    court: [
+      { label: 'Bail hearing', date: '2026-12-23', venue: 'Robert S.K. Welch Courthouse', address: '59 Church Street, St. Catharines' }
+    ],
+    contact: { unit: '1 District', phone: '905-688-4111', ext: '1009504', anonymous: '289-248-1058' },
+    incident_number: '26-159119'
+  },
+  {
+    id: 'nrps-2026-12-22-st-catharines-wanted-stolen-property',
+    date: '2026-12-22',
+    headline: 'St Catharines Man Wanted in Stolen Property Investigation',
+    municipality: 'St. Catharines',
+    type: 'Media Release (Theft / Wanted Person)',
+    url: 'https://www.niagarapolice.ca/news/posts/st-catharines-man-wanted-in-stolen-property-investigation/',
+    source: 'Niagara Regional Police Service',
+    tags: ['Theft', 'Wanted', 'Stolen Property', 'St. Catharines', 'Search Warrant', '2 District'],
+    category: 'theft',
+    published: '2026-12-22T00:00:00-05:00',
+    incident_number: '26-158021',
+    contact: { unit: '2 District Detective Office', phone: '905-688-4111', ext: '1009346', anonymous: '289-248-1058' }
+  },
+  {
+    id: 'nrps-2026-12-21-fort-erie-missing-located',
+    date: '2026-12-21',
+    headline: 'Update 1 - Located Safely - MISSING PERSON: 14 Year-Old Camille POWERS-PEARSON of Fort Erie',
+    municipality: 'Fort Erie',
+    type: 'Media Release (Missing Person Update)',
+    url: 'https://www.niagarapolice.ca/news/posts/update-1-located-safely-missing-person-14-year-old-camille-powers-pearson-of-fort-erie/',
+    source: 'Niagara Regional Police Service',
+    tags: ['Missing Person', 'Located', 'Update', 'Fort Erie', '5 District'],
+    category: 'missing-person',
+    published: '2026-12-21T00:00:00-05:00',
+    incident_number: '26-158554'
+  },
   {
     id: 'nrps-2026-10-22-niagara-falls-drug-trafficking-seizure-200k',
     date: '2026-10-22',
@@ -1068,5 +1119,6 @@ export function getNrpsStats(now = getRenderNow()) {
     latestDate,
   };
 }
+
 
 
