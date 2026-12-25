@@ -6,13 +6,71 @@
  * - thorold.ca
  * - niagararegion.ca
  *
- * Updated: 2026-10-21
- * Note: Added Committee of Adjustment hearings for 74 and 78 Oliver Lane (A-56/26 and A-57/26, Nov 12, 2026). Road closures for Oct. 20 page returned 404.
+ * Updated: 2026-12-25
+ * Note: Added 473 Carlton St open house (Jan 12 2027), Welland 2027 budget special council (Jan 13), Thorold 1777 Turner Rd public meeting (Jan 19), Niagara Region Police Service Board applicants (deadline Jan 11). Past Nov hearings remain historical.
  * Next review: Daily
  */
 import { getRenderNow, parseTorontoDate } from "../utils/renderClock.js";
 
 export const planningNotices = [
+  {
+    id: "stc-473-carlton-st-open-house",
+    municipality: "St. Catharines",
+    type: "Official Plan Amendment / Zoning By-law Amendment (Open House)",
+    title: "473 Carlton Street — Complete Application and Open House for Medical Office",
+    description: "Applications for Official Plan and Zoning By-law Amendments for 473 Carlton Street to permit a one-storey medical office building. Open House on January 12, 2027 at 6 p.m. in Burgoyne Woods Room, City Hall. Written comments due by January 11, 2027 to Brenda Stan, Planner.",
+    fileNumber: "26 117829 OP / 26 117834 ZA",
+    status: "Open House Scheduled",
+    meetingDate: "2027-01-12T18:00:00",
+    meetingLocation: "Burgoyne Woods Room, 3rd Floor, City Hall, 50 Church Street (James Street Entrance)",
+    submissionDeadline: "2027-01-11",
+    publishedDate: "2026-12-18",
+    sourceUrl: "https://www.stcatharines.ca/news/posts/notice-of-complete-application-and-open-house-473-carlton-street/",
+    category: "official-plan-amendment",
+    tags: ["Official Plan", "Zoning", "Carlton Street", "Open House", "St. Catharines", "Medical Office"],
+  },
+  {
+    id: "welland-2027-budget-special-council",
+    municipality: "Welland",
+    type: "Special Council Meeting (Budget)",
+    title: "2027 Tax Supported Budget and Water/Wastewater Rates — Special Council Meeting",
+    description: "Special Council meeting on January 13, 2027 at 5 p.m. to consider the 2027 Tax Supported Budget and Water/Wastewater Rates. A further meeting for budget amendments is scheduled for February 3, 2027 at 5 p.m. Budget package available January 6, 2027 on Engage Welland.",
+    status: "Hearing Scheduled",
+    meetingDate: "2027-01-13T17:00:00",
+    meetingLocation: "Live-streamed; Civic Square Council Chambers",
+    publishedDate: "2026-12-22",
+    sourceUrl: "https://www.welland.ca/news/posts/notice-of-intention-to-consider-2027-tax-supported-budget-and-waterwastewater-rates/",
+    category: "council-meeting",
+    tags: ["Budget", "Council", "Welland", "2027 Budget", "Special Meeting"],
+  },
+  {
+    id: "thorold-1777-turner-rd-public-meeting",
+    municipality: "Thorold",
+    type: "Official Plan Amendment / Zoning By-law Amendment (Public Meeting)",
+    title: "1777 Turner Road — Public Meeting for Fitness Centre and Place of Assembly",
+    description: "Public meeting on January 19, 2027 at 5:30 p.m. (hybrid) for Official Plan and Zoning By-law Amendments to permit a fitness centre and place of assembly/banquet hall at 1777 Turner Road in addition to the existing residential use.",
+    fileNumber: "D09-02-2026; D14-11-2026",
+    status: "Hearing Scheduled",
+    meetingDate: "2027-01-19T17:30:00",
+    meetingLocation: "City Hall Council Chamber or City of Thorold YouTube channel",
+    publishedDate: "2026-12-17",
+    sourceUrl: "https://www.thorold.ca/news/news/notice-of-public-meeting-for-a-zoning-by-law-amendment-1777-turner-road/",
+    category: "official-plan-amendment",
+    tags: ["Official Plan", "Zoning", "Turner Road", "Public Meeting", "Thorold", "Fitness Centre"],
+  },
+  {
+    id: "region-police-service-board-applicants",
+    municipality: "Niagara Region",
+    type: "Public Notice (Board Appointment)",
+    title: "Seeking Community Member for Niagara Regional Police Service Board",
+    description: "Niagara Regional Council is seeking one community member from within the region to join the Police Service Board for a four-year term beginning January 29, 2027. Applications accepted until 4 p.m. on Monday, January 11, 2027.",
+    status: "Open",
+    submissionDeadline: "2027-01-11T16:00:00",
+    publishedDate: "2026-12-22",
+    sourceUrl: "https://www.niagararegion.ca/news-and-notices/posts/niagara-region-is-seeking-applicants-for-police-service-board/",
+    category: "public-notice",
+    tags: ["Police Service Board", "Appointment", "Niagara Region", "Community Member", "Applications"],
+  },
   {
     id: "stc-78-oliver-lane-a-57-26",
     municipality: "St. Catharines",
