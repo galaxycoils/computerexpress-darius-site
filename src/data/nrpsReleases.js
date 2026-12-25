@@ -2,13 +2,78 @@
  * NRPS Police Media Releases for St. Catharines Digital
  * Sourced exclusively from https://www.niagarapolice.ca/news/posts/
  * Official Niagara Regional Police Service media releases & community notifications.
- * Updated: 2026-10-22
+ * Updated: 2026-12-25
  * Next review: Daily (cron) — refresh from niagarapolice.ca
- * Note: Added the Oct 21 Thorold weapons release (five youths, incident 26-132903) and two Oct 22 Niagara Falls releases (drug trafficking seizure, incident 26-132779; ICE Unit arrest, incident 26-110157). The Oct 20 located-person update remains in the archive.
+ * Note: Added recent December 2026 releases including Welland drug/firearms seizure (Dec 24), Port Colborne break-and-enter firearms recovery (Dec 24), St. Catharines fatal impaired driving (Dec 23), St. Catharines stolen property wanted (Dec 22), and Fort Erie missing person located (Dec 21).
  */
+
 import { getRenderNow } from '../utils/renderClock.js'
 
 export const nrpsReleases = [
+  {
+    id: 'nrps-2026-12-24-welland-drug-firearms-seizure',
+    date: '2026-12-24',
+    headline: '3 District Street Crime Unit Shutters Illegal Drug Trafficking Operation, Firearm Seized – Welland',
+    municipality: 'Welland',
+    type: 'Media Release (Drug Trafficking / Firearms Investigation)',
+    url: 'https://www.niagarapolice.ca/news/posts/3-district-street-crime-unit-shutters-illegal-drug-trafficking-operation-firearm-seized/',
+    source: 'Niagara Regional Police Service',
+    tags: ['Drug Trafficking', 'Firearms', 'Arrest', 'Welland', '3 District', 'Street Crime Unit'],
+    category: 'drug-investigation',
+    published: '2026-12-24T00:00:00-05:00',
+    incident_number: 'NRPS incident related to Dec 16 investigation'
+  },
+  {
+    id: 'nrps-2026-12-24-port-colborne-stolen-firearms',
+    date: '2026-12-24',
+    headline: 'Two Arrested and Stolen Firearms Recovered in Port Colborne Break and Enter',
+    municipality: 'Port Colborne',
+    type: 'Media Release (Break and Enter / Firearms Recovery)',
+    url: 'https://www.niagarapolice.ca/news/posts/two-arrested-and-stolen-firearms-recovered-in-port-colborne-break-and-enter/',
+    source: 'Niagara Regional Police Service',
+    tags: ['Break and Enter', 'Firearms', 'Arrest', 'Port Colborne', '6 District'],
+    category: 'firearms',
+    published: '2026-12-24T00:00:00-05:00'
+  },
+  {
+    id: 'nrps-2026-12-23-st-catharines-fatal-impaired',
+    date: '2026-12-23',
+    headline: '29-year-old Welland Man Charged in Fatal Impaired Driving Investigation – St. Catharines',
+    municipality: 'St. Catharines',
+    type: 'Media Release (Fatal Collision / Impaired Driving)',
+    url: 'https://www.niagarapolice.ca/news/posts/29-year-old-welland-man-charged-in-fatal-impaired-driving-investigation/',
+    source: 'Niagara Regional Police Service',
+    tags: ['Impaired Driving', 'Fatal Collision', 'Arrest', 'St. Catharines', '1 District'],
+    category: 'collision',
+    published: '2026-12-23T00:00:00-05:00',
+    location: { text: 'Pelham Road near Seventh Street Louth, St. Catharines', lat: null, lng: null },
+    incident_number: '26-159119'
+  },
+  {
+    id: 'nrps-2026-12-22-st-catharines-stolen-property-wanted',
+    date: '2026-12-22',
+    headline: 'St Catharines Man Wanted in Stolen Property Investigation',
+    municipality: 'St. Catharines',
+    type: 'Media Release (Theft / Wanted)',
+    url: 'https://www.niagarapolice.ca/news/posts/st-catharines-man-wanted-in-stolen-property-investigation/',
+    source: 'Niagara Regional Police Service',
+    tags: ['Theft', 'Wanted', 'St. Catharines', '2 District'],
+    category: 'theft',
+    published: '2026-12-22T00:00:00-05:00'
+  },
+  {
+    id: 'nrps-2026-12-21-fort-erie-missing-located',
+    date: '2026-12-21',
+    headline: 'Update 1 - Located Safely - MISSING PERSON: 14 Year-Old Camille POWERS-PEARSON of Fort Erie',
+    municipality: 'Fort Erie',
+    type: 'Media Release (Missing Person Update)',
+    url: 'https://www.niagarapolice.ca/news/posts/update-1-located-safely-missing-person-14-year-old-camille-powers-pearson-of-fort-erie/',
+    source: 'Niagara Regional Police Service',
+    tags: ['Missing Person', 'Located', 'Update', 'Fort Erie'],
+    category: 'missing-person',
+    published: '2026-12-21T00:00:00-05:00',
+    incident_number: '26-158554'
+  },
   {
     id: 'nrps-2026-10-22-niagara-falls-drug-trafficking-seizure-200k',
     date: '2026-10-22',
